@@ -1,7 +1,7 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    addressable (2.9.1)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     csv (3.3.7)
     dotenv (3.2.0)
@@ -59,7 +59,7 @@ GEM
     ostruct (0.6.3)
     parallel (1.28.0)
     pathname-common_prefix (0.0.2)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     racc (1.8.1)
     reverse_markdown (3.0.2)
       nokogiri
