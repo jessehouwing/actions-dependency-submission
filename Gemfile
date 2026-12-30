@@ -2,6 +2,6 @@
 
 source 'https://rubygems.org'
 
-gem 'csv', '~> 3.3'
+gem 'csv', '~> 3.4'
 gem 'licensed', '~> 5.1'
 gem "faraday", ">= 2.14.1"
