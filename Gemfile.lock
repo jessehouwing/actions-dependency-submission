@@ -3,9 +3,9 @@ GEM
   specs:
     addressable (2.9.1)
       public_suffix (>= 2.0.2, < 8.0)
-    csv (3.3.7)
+    csv (3.4.0)
     dotenv (3.2.0)
-    faraday (2.15.1)
+    faraday (2.17.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
       logger
@@ -30,7 +30,7 @@ GEM
       rugged (>= 0.24, < 2.0)
       thor (>= 0.19, < 2.0)
     logger (1.7.0)
-    net-http (0.10.0)
+    net-http (0.11.1)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
     net-protocol (0.4.0)
@@ -71,7 +71,7 @@ GEM
     thor (1.5.0)
     timeout (0.6.1)
     tomlrb (2.0.4)
-    uri (1.1.2)
+    uri (1.1.4)
 
 PLATFORMS
   aarch64-linux-gnu
@@ -85,7 +85,7 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
-  csv (~> 3.3)
+  csv (~> 3.4)
   faraday (>= 2.14.1)
   licensed (~> 5.1)
 
